@@ -1,0 +1,22 @@
+[
+  "Ledger and bank reconciliation",
+  "Validate journal totals before clearing cash receipts against bank statements. Compare actual expenses to budget by cost centre.",
+  [
+    "cost_centre",
+    "debit",
+    "credit",
+    "cash_receipt",
+    "bank_deposit",
+    "budget",
+    "expense"
+  ],
+  [
+    3,
+    4000,
+    4000,
+    900,
+    850,
+    3000,
+    3300
+  ]
+]
